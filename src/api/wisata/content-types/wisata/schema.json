@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "wisatas",
+  "info": {
+    "singularName": "wisata",
+    "pluralName": "wisatas",
+    "displayName": "Wisata"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "gambar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "nama": {
+      "type": "string"
+    }
+  }
+}

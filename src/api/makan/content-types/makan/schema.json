@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "makans",
+  "info": {
+    "singularName": "makan",
+    "pluralName": "makans",
+    "displayName": "makan"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nama": {
+      "type": "string"
+    },
+    "deskripsi": {
+      "type": "richtext"
+    },
+    "gambar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

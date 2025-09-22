@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "satus",
+  "info": {
+    "singularName": "satu",
+    "pluralName": "satus",
+    "displayName": "satu"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Toba": {
+      "type": "string"
+    },
+    "Caption": {
+      "type": "text"
+    },
+    "Heros": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
